@@ -7642,14 +7642,14 @@ export const SCREEN2_DATA: ScreenData.ScreenDataProps = {
             },
             //
             {
-                signalName: 'L2_16DN',
+                signalName: 'L2_18D',
                 signalPos: { x: '2060', y: '1480' },
                 trainPos: { x: '2075', y: '1480' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
             },
             {
-                signalName: 'L2_17D',
+                signalName: 'L2_19DN',
                 signalPos: { x: '2060', y: '1500' },
                 trainPos: { x: '2075', y: '1500' },
                 signalType: 'abs_standard',

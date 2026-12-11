@@ -175,6 +175,12 @@ export const serverListOnAbortOrEmpty: SimRailDataTypes.ServerData[] = [
     "IsActive": false,
   },
   {
+    "ServerCode": "ku1",
+    "ServerName": "KU1 SERVER LOAD TEST",
+    "ServerRegion": "Europe",
+    "IsActive": false,
+  },
+  {
     "ServerCode": "pl1",
     "ServerName": "PL1 (Polski)",
     "ServerRegion": "Europe",
@@ -258,6 +264,7 @@ export const serverTimeOffsetFallback: ServerTimeOffset = {
     "int4": 12,
     "int5": 1,
     "int9": -3,
+    "ku1": -1,
     "pl1": -7,
     "pl2": -3,
     "pl3": 1,

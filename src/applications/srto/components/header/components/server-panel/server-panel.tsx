@@ -169,6 +169,7 @@ export function ServerPanel({
                         </div>
                         <ServerOption code='cz1' {...ServerOptionObj} />
                         <ServerOption code='fr1' {...ServerOptionObj} />
+                        <ServerOption code='ku1' extra='SERVER LOAD TEST' {...ServerOptionObj} />
                         <ServerOption code='xbx1' {...ServerOptionObj} />
                         <ServerOption code='xbx2' {...ServerOptionObj} />
                         <ServerOption code='xbx3' {...ServerOptionObj} />
